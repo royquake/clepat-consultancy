@@ -29,3 +29,5 @@
 .top-items span{white-space:nowrap}
 .top-items span:not(:last-child)::after{content:"·";display:inline-block;margin-left:12px;opacity:.75}
 @media(max-width:760px){.top{padding:10px 0}.top-items{font-size:.78rem;line-height:1.4;column-gap:9px;row-gap:5px}.top-items span:not(:last-child)::after{margin-left:9px}}
+
+.hero p{color:rgba(255,255,255,.94)}
