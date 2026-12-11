@@ -22,3 +22,10 @@
 @media(min-width:761px){
   .menu-toggle,.menu-button{display:none}
 }
+
+/* Compact, balanced business information banner */
+.top{padding:9px 0}
+.top-items{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;column-gap:12px;row-gap:3px;text-align:center;font-size:.88rem;line-height:1.45}
+.top-items span{white-space:nowrap}
+.top-items span:not(:last-child)::after{content:"·";display:inline-block;margin-left:12px;opacity:.75}
+@media(max-width:760px){.top{padding:10px 0}.top-items{font-size:.78rem;line-height:1.4;column-gap:9px;row-gap:5px}.top-items span:not(:last-child)::after{margin-left:9px}}
